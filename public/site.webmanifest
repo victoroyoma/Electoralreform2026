@@ -1,0 +1,74 @@
+{
+  "name": "ElectionWatch Nigeria",
+  "short_name": "ElectionWatch",
+  "description": "Real-time election monitoring and transparency platform for Nigeria",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1E3A8A",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en-NG",
+  "categories": ["government", "news", "politics"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/dashboard.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "label": "Election Dashboard"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Live Map",
+      "short_name": "Map",
+      "url": "/?page=map",
+      "description": "View live electoral map"
+    },
+    {
+      "name": "Verify Result",
+      "short_name": "Verify",
+      "url": "/?page=verify",
+      "description": "Verify polling unit results"
+    },
+    {
+      "name": "Report Anomaly",
+      "short_name": "Report",
+      "url": "/?page=report",
+      "description": "Report electoral irregularities"
+    }
+  ]
+}

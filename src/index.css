@@ -1,0 +1,299 @@
+
+/* URL IMPORTS (SUCH AS FONT IMPORTS) SHOULD BE KEPT ABOVE TAILWIND IMPORTS - DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+/* PLEASE NOTE: THESE TAILWIND IMPORTS SHOULD NEVER BE DELETED - DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+/* DO NOT DELETE THESE TAILWIND IMPORTS, OTHERWISE THE STYLING WILL NOT RENDER AT ALL - DO NOT DELETE THIS COMMENT */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  body {
+    font-family: 'Inter', sans-serif;
+    @apply text-gray-900 bg-gradient-to-br from-slate-50 via-white to-blue-50/30;
+  }
+
+  ::selection {
+    @apply bg-blue-900 text-white;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300/60 rounded-full hover:bg-gray-400/80 transition-colors;
+  }
+
+  /* Focus Styles */
+  :focus-visible {
+    @apply outline-none ring-2 ring-blue-500/50 ring-offset-2;
+  }
+}
+
+@layer components {
+  /* Enhanced Button Styles */
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 text-base font-semibold rounded-xl text-white 
+           bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800
+           shadow-lg shadow-blue-500/25 hover:shadow-xl hover:shadow-blue-500/30
+           transform hover:-translate-y-0.5 active:translate-y-0
+           transition-all duration-200 ease-out;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 text-base font-semibold rounded-xl
+           text-gray-700 bg-white border-2 border-gray-200 hover:border-gray-300
+           shadow-md hover:shadow-lg hover:bg-gray-50
+           transform hover:-translate-y-0.5 active:translate-y-0
+           transition-all duration-200 ease-out;
+  }
+
+  .btn-success {
+    @apply inline-flex items-center justify-center px-6 py-3 text-base font-semibold rounded-xl text-white
+           bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700
+           shadow-lg shadow-emerald-500/25 hover:shadow-xl hover:shadow-emerald-500/30
+           transform hover:-translate-y-0.5 active:translate-y-0
+           transition-all duration-200 ease-out;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center px-6 py-3 text-base font-semibold rounded-xl
+           text-red-600 bg-red-50 border-2 border-red-200 hover:border-red-300 hover:bg-red-100
+           shadow-md hover:shadow-lg
+           transform hover:-translate-y-0.5 active:translate-y-0
+           transition-all duration-200 ease-out;
+  }
+
+  /* Enhanced Card Styles */
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-gray-100/80 
+           hover:shadow-md hover:border-gray-200/80 
+           transition-all duration-300 ease-out;
+  }
+
+  .card-elevated {
+    @apply bg-white rounded-2xl shadow-lg shadow-gray-200/50 border border-gray-100/50
+           hover:shadow-xl hover:shadow-gray-300/50
+           transition-all duration-300 ease-out;
+  }
+
+  /* Enhanced Input Styles */
+  .input-field {
+    @apply block w-full px-4 py-3 text-gray-900 bg-white border-2 border-gray-200 rounded-xl
+           placeholder:text-gray-400
+           focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10
+           transition-all duration-200 ease-out;
+  }
+
+  .select-field {
+    @apply block w-full px-4 py-3 text-gray-900 bg-white border-2 border-gray-200 rounded-xl
+           appearance-none cursor-pointer
+           focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10
+           transition-all duration-200 ease-out;
+  }
+
+  /* Status Badge Styles */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold;
+  }
+
+  .badge-success {
+    @apply bg-emerald-100 text-emerald-700 ring-1 ring-emerald-500/20;
+  }
+
+  .badge-warning {
+    @apply bg-amber-100 text-amber-700 ring-1 ring-amber-500/20;
+  }
+
+  .badge-danger {
+    @apply bg-red-100 text-red-700 ring-1 ring-red-500/20;
+  }
+
+  .badge-info {
+    @apply bg-blue-100 text-blue-700 ring-1 ring-blue-500/20;
+  }
+
+  /* Glass Effect */
+  .glass {
+    @apply bg-white/80 backdrop-blur-xl border border-white/20 shadow-xl;
+  }
+
+  /* Gradient Text */
+  .gradient-text {
+    @apply bg-gradient-to-r from-blue-600 via-blue-700 to-blue-800 bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+  .animation-delay-600 {
+    animation-delay: 600ms;
+  }
+
+  /* Smooth transitions for interactive elements */
+  .interactive {
+    @apply transform transition-all duration-200 ease-out hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  /* Shimmer effect for loading states */
+  .shimmer {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+}
+
+/* Custom Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(59, 130, 246, 0);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Mobile-Specific Improvements */
+@media (max-width: 640px) {
+  /* Improve touch targets */
+  .btn-primary,
+  .btn-secondary,
+  .btn-success,
+  .btn-danger {
+    @apply py-3.5 min-h-[48px];
+  }
+
+  /* Better input spacing on mobile */
+  .input-field,
+  .select-field {
+    @apply py-3.5 text-base;
+  }
+
+  /* Hide scrollbar on mobile for cleaner look */
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+
+  /* Improve modal positioning */
+  .modal-content {
+    @apply max-h-[85vh] my-4;
+  }
+
+  /* Stack badges on mobile */
+  .badge-stack-mobile {
+    @apply flex flex-wrap gap-1;
+  }
+}
+
+/* Safe area insets for notched devices */
+@supports (padding: max(0px)) {
+  .safe-top {
+    padding-top: max(1rem, env(safe-area-inset-top));
+  }
+  
+  .safe-bottom {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+  
+  .safe-x {
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+}
+
+/* Touch-friendly spacing */
+@media (hover: none) and (pointer: coarse) {
+  .touch-spacing > * + * {
+    @apply mt-3;
+  }
+}
+
+/* Prevent text selection during touch interactions */
+.no-select {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Smooth momentum scrolling */
+.scroll-smooth-mobile {
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+}
+
+/* Active state for touch devices */
+@media (hover: none) {
+  .touch-active:active {
+    @apply scale-[0.98] opacity-80;
+  }
+}
+
+/* Hide scrollbar but keep scrolling functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
